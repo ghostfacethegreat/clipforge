@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="assets/brand-banner.svg" alt="Ghostface independent software banner" width="100%">
+
+<sub>✦ AI SYSTEMS &nbsp;·&nbsp; ⌘ MACOS SOFTWARE &nbsp;·&nbsp; ⟡ AUTOMATION &nbsp;·&nbsp; ⌬ DEVELOPER TOOLS</sub>
+
+</div>
+
+---
+
 # Clipforge
 
 Auto clip maker: paste a link (or connect a YouTube channel) and get ranked vertical clips with animated captions, an editor, auto-posting, and Content Rewards submission. Transcription runs locally with Whisper — no API key needed for the core flow.
@@ -78,3 +88,10 @@ Face-centered cropping needs `opencv-python-headless` (`pip install -e "server[f
 - First transcription downloads the Whisper model once (~140 MB for `base`).
 - Long videos are downloaded with yt-dlp into `data/uploads`.
 - The app stores everything locally. Put it behind authentication before exposing it publicly.
+
+
+---
+
+<div align="center">
+  <sub>✦ GHOSTFACE / INDEPENDENT SOFTWARE DEVELOPMENT &nbsp;·&nbsp; RESEARCH / BUILD / REFINE</sub>
+</div>
